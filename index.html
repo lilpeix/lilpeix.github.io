@@ -65,12 +65,18 @@
         <p>Si quieres hablar de producto, desarrollo o cualquier otra cosa, puedes escribirme a 
           <a href="mailto:lucascortadagimeno@gmail.com">lucascortadagimeno@gmail.com</a>.</p>
         <form>
-          <label for="nombre">Nombre:</label>
-          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
-          <label for="email">Correo electrónico:</label>
-          <input type="email" id="email" name="email" placeholder="tu@correo.com" required> 
-          <label for="mensaje">Mensaje:</label>
-          <textarea id="mensaje" name="mensaje" placeholder="Cuéntame..." required></textarea>
+          <div class="campo">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+          </div>
+          <div class="campo">
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email" placeholder="tu@correo.com" required>
+          </div>
+          <div class="campo">
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" placeholder="Cuéntame..." required></textarea>
+          </div>
           <button type="submit">Enviar</button>
         </form>
       </section>
