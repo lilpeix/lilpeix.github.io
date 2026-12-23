@@ -18,6 +18,13 @@ Esta landing es mi primer proyecto de la ruta y crecerá semana a semana hasta c
 - **Formulario de contacto:** campos de nombre, correo y mensaje con etiquetas asociadas, tipos correctos y validación básica del navegador.
 - **Git y GitHub:** historial de commits con mensajes claros y publicación de la página con GitHub Pages.
 
+## Qué he practicado en la semana 2
+
+- **CSS desde cero:** selectores, cascada y especificidad, modelo de caja y variables de diseño.
+- **Flexbox:** navegación en fila, sección «Sobre mí» en dos columnas y pie repartido.
+- **Grid y responsive:** tarjetas de habilidades que se adaptan solas y media query para pantallas estrechas.
+- **Accesibilidad:** foco visible al navegar con teclado, contraste verificado y respeto a `prefers-reduced-motion`.
+
 ## Estructura del repositorio
 
 - `index.html` — la página
