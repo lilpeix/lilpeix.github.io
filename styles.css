@@ -2,7 +2,7 @@
   --color-fondo: #fafafa;
   --color-texto: #1a1a1a;
   --color-texto-suave: #555555;
-  --color-acento: #14532d; /* tu elección aquí */
+  --color-acento: #14532d;
   --color-borde: #e5e5e5;
   --ancho-maximo: 44rem;
 }
@@ -69,4 +69,50 @@ a:focus-visible {
 img {
   max-width: 100%;
   height: auto;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+}
+
+nav a {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+.sobre-mi-contenido {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.sobre-mi-texto {
+  flex: 1;
+}
+
+.foto {
+  flex: 0 0 12rem;
+  margin: 0;
+}
+
+.foto img {
+  display: block;
+  border-radius: 1rem;
+}
+
+.foto figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--color-texto-suave);
+  text-align: center;
 }
