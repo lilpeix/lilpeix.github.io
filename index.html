@@ -11,9 +11,10 @@
       <p>Llevo años definiendo qué construir. Ahora estoy aprendiendo a construirlo también con código.</p>
       <nav>
         <ul>
-          <li>Sobre mí</li>
-          <li>Experiencia</li>
-          <li>Qué estoy aprendiendo</li>
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#experiencia">Experiencia</a></li>
+          <li><a href="#aprendiendo">Qué estoy aprendiendo</a></li>
+          <li><a href="contacto">Contacto</a></li>
         </ul>
       </nav>
     </header>
@@ -24,6 +25,10 @@
         <p>Soy Lucas, Product Owner con formación en ingeniería informática. 
             Después de una etapa centrado en producto, estoy retomando la programación para unir las dos miradas: 
             entender qué necesita el usuario y ser capaz de construir la solución.</p>
+        <figure>
+          <img src="images/photo-perfil.jpg" alt="Lucas, Product Owner en ruta hacia Product Engineer">
+          <figcaption>Lucas, construyendo esta landing semana a semana.</figcaption>
+        </figure>
       </section>
 
       <section id="experiencia">
@@ -31,6 +36,13 @@
         <p>Como Product Owner trabajo definiendo qué construir, por qué y en qué orden, 
             en colaboración con equipos técnicos. Esa experiencia es mi punto de partida como desarrollador: 
             conozco el ciclo de vida de un producto y ahora estoy sumando las herramientas para implementarlo.</p>
+        <ul>
+          <li>Definición y priorización de producto — mi experiencia actual como Product Owner</li>
+          <li>HTML semántico — en curso, semana 1 de la ruta</li>
+          <li>Git y GitHub — en curso, ya versionando este proyecto</li>
+          <li>TypeScript y React — próximos pasos de la ruta</li>
+          <li>Node.js y PostgreSQL — próximos pasos de la ruta</li>
+        </ul>
       </section>
 
       <section id="aprendiendo">
@@ -43,10 +55,28 @@
                 Esta landing es mi primer proyecto y crecerá conmigo hasta convertirse en mi portfolio.</p>
         </article>
       </section>
+      <section id="contacto">
+        <h2>Contacto</h2>
+        <p>Si quieres hablar de producto, desarrollo o cualquier otra cosa, puedes escribirme a 
+          <a href="mailto:lucascortadagimeno@gmail.com">lucascortadagimeno@gmail.com</a>.</p>
+        <form>
+          <label for="nombre">Nombre:</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+          <label for="email">Correo electrónico:</label>
+          <input type="email" id="email" name="email" placeholder="tu@correo.com" required> 
+          <label for="mensaje">Mensaje:</label>
+          <textarea id="mensaje" name="mensaje" placeholder="Cuéntame..." required></textarea>
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
     </main>
 
     <footer>
       <p>Lucas · 2026 · Construyendo en público, semana a semana.</p>
+      <ul>
+        <li><a href="https://github.com/lilpeix" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/lucas-cortada-gimeno-314952270/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      </ul>
     </footer>
   </body>
 </html>
