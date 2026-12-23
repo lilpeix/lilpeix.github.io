@@ -27,3 +27,46 @@ footer {
   margin-inline: auto;
   padding-inline: 1.25rem;
 }
+
+h1 {
+  font-size: 2.5rem;
+  line-height: 1.15;
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+
+h2 {
+  font-size: 1.75rem;
+  line-height: 1.25;
+  margin-top: 3rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--color-acento);
+}
+
+h3 {
+  font-size: 1.25rem;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+a {
+  color: var(--color-acento);
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--color-acento);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
