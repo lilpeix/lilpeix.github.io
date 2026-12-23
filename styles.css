@@ -197,8 +197,7 @@ button {
 
 .campo input:focus-visible,
 .campo textarea:focus-visible {
-  outline: 3px solid var(--color-acento);
-  outline-offset: 1px;
+  outline: 2px solid var(--color-acento);
   border-color: var(--color-acento);
 }
 
@@ -207,7 +206,7 @@ button {
 }
 
 button:hover {
-  background-color: var(--color-acento);
+  background-color: #0f4023;
 }
 
 button:focus-visible {
